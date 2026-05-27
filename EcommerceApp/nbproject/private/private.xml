@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/Bhavna/OneDrive/Documents/NetBeansProjects/EcommerceApp/src/ecommerceapp/EcommerceApp.java</file>
+            <file>file:/C:/Users/Bhavna/OneDrive/Documents/NetBeansProjects/EcommerceApp/src/db/DBConnection.java</file>
+            <file>file:/C:/Users/Bhavna/OneDrive/Documents/NetBeansProjects/EcommerceApp/src/model/User.java</file>
+            <file>file:/C:/Users/Bhavna/OneDrive/Documents/NetBeansProjects/EcommerceApp/src/ui/RegisterFrame.java</file>
+            <file>file:/C:/Users/Bhavna/OneDrive/Documents/NetBeansProjects/EcommerceApp/src/dao/UserDAO.java</file>
+            <file>file:/C:/Users/Bhavna/OneDrive/Documents/NetBeansProjects/EcommerceApp/src/ui/LoginFrame.java</file>
+            <file>file:/C:/Users/Bhavna/OneDrive/Documents/NetBeansProjects/EcommerceApp/src/ui/CustomerDashboard.java</file>
+            <file>file:/C:/Users/Bhavna/OneDrive/Documents/NetBeansProjects/EcommerceApp/src/ui/CartFrame.java</file>
+            <file>file:/C:/Users/Bhavna/OneDrive/Documents/NetBeansProjects/EcommerceApp/src/dao/CartDAO.java</file>
+            <file>file:/C:/Users/Bhavna/OneDrive/Documents/NetBeansProjects/EcommerceApp/src/dao/ProductDAO.java</file>
+            <file>file:/C:/Users/Bhavna/OneDrive/Documents/NetBeansProjects/EcommerceApp/src/dao/OrderDAO.java</file>
+            <file>file:/C:/Users/Bhavna/OneDrive/Documents/NetBeansProjects/EcommerceApp/src/ui/ForgotPasswordFrame.java</file>
+            <file>file:/C:/Users/Bhavna/OneDrive/Documents/NetBeansProjects/EcommerceApp/src/model/CurrentUser.java</file>
+        </group>
+    </open-files>
+</project-private>
